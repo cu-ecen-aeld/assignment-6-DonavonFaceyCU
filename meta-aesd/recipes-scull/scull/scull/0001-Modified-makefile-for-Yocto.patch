@@ -1,0 +1,23 @@
+From 72e81bfc74535df1aa5d54a5e1fa345401a3c62a Mon Sep 17 00:00:00 2001
+From: DonavonFaceyCU <dofa5688@colorado.edu>
+Date: Sun, 12 Oct 2025 18:49:05 -0600
+Subject: [PATCH] Modified makefile for Yocto
+
+---
+ Makefile | 5 +----
+ 1 file changed, 1 insertion(+), 4 deletions(-)
+
+diff --git a/Makefile b/Makefile
+index d410464..c4f2e2e 100644
+--- a/Makefile
++++ b/Makefile
+@@ -1,8 +1,5 @@
+ 
+-SUBDIRS =  misc-modules \
+-           skull scull scullc scullp lddbus sculld scullv shortprint simple tty \
+-	   pci usb\
+-	   sbull snull short
++SUBDIRS =  misc-modules scull
+ 
+ all: subdirs
+ 
